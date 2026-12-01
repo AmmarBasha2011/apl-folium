@@ -1,0 +1,20 @@
+{
+  "name": "folium",
+  "package": "folium",
+  "version": "1.0.0",
+  "title": "مكتبة folium — الخرائط للغة APL",
+  "description": "الخرائط. كلمات عربية للغة APL تلف حزمة folium.",
+  "entry": "folium_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "folium"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "folium"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-folium"
+}
