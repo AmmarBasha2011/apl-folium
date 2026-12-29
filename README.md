@@ -1,3 +1,5 @@
+Last updated: 2026-12-01
+
 # مكتبة folium للغة APL
 
 الخرائط. كلمات عربية للغة APL تلف حزمة Python الحقيقية `folium`.
